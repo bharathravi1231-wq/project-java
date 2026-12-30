@@ -1,6 +1,7 @@
 
 import java.util.Scanner;
 
+
 // Student class - OOP
 class Student {
     int id;
